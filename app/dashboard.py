@@ -62,7 +62,7 @@ with right:
     st.subheader("Movement Heatmap")
     heatmap = OUTPUT_DIR / "heatmap.png"
     if heatmap.exists():
-        st.image(str(heatmap), use_container_width=True)
+        st.image(str(heatmap), width="stretch")
     else:
         st.info("Heatmap has not been generated yet.")
 
@@ -71,7 +71,7 @@ if not tracks.empty:
     density = tracks.groupby("time_sec")["track_id"].nunique().reset_index(name="visible_people")
     fig = px.line(density, x="time_sec", y="visible_people", labels={"time_sec": "Time (sec)", "visible_people": "Visible people"})
     fig.add_hline(y=summary["density_alert_threshold"], line_dash="dash", annotation_text="Density alert threshold")
-    st.plotly_chart(fig, use_container_width=True)
+    st.plotly_chart(fig, width="stretch")
 
     st.subheader("Movement Scatter Map")
     sampled_tracks = tracks.iloc[:: max(len(tracks) // 5000, 1)]
@@ -85,24 +85,24 @@ if not tracks.empty:
         title="Tracked foot positions by person ID",
     )
     fig.update_yaxes(autorange="reversed", scaleanchor="x", scaleratio=1)
-    st.plotly_chart(fig, use_container_width=True)
+    st.plotly_chart(fig, width="stretch")
 
 if not dwell.empty:
     st.subheader("Zone Dwell Time")
     zone_totals = dwell.groupby("zone", as_index=False)["dwell_seconds"].sum().sort_values("dwell_seconds", ascending=False)
     fig = px.bar(zone_totals, x="zone", y="dwell_seconds", color="zone", labels={"zone": "Zone", "dwell_seconds": "Total dwell seconds"})
-    st.plotly_chart(fig, use_container_width=True)
+    st.plotly_chart(fig, width="stretch")
 
     st.subheader("Top Individual Dwell Sessions")
-    st.dataframe(dwell.sort_values("dwell_seconds", ascending=False).head(50), use_container_width=True)
+    st.dataframe(dwell.sort_values("dwell_seconds", ascending=False).head(50), width="stretch")
 
 st.subheader("Entry / Exit Events")
 if events.empty:
     st.info("No line-crossing events detected yet. Adjust `config/zones.json` entry_line.x if needed.")
 else:
     event_counts = events.groupby(["event", "time_sec"]).size().reset_index(name="count")
-    st.plotly_chart(px.scatter(event_counts, x="time_sec", y="count", color="event"), use_container_width=True)
-    st.dataframe(events, use_container_width=True)
+    st.plotly_chart(px.scatter(event_counts, x="time_sec", y="count", color="event"), width="stretch")
+    st.dataframe(events, width="stretch")
 
 with st.expander("Raw Summary"):
     st.json(summary)
