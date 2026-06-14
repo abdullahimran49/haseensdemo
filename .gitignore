@@ -1,0 +1,13 @@
+.venv/
+__pycache__/
+*.py[cod]
+
+logs/
+.streamlit/secrets.toml
+
+data/
+yolo11n.pt
+outputs/annotated.mp4
+
+.DS_Store
+Thumbs.db

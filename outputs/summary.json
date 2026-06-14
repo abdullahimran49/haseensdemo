@@ -1,0 +1,22 @@
+{
+  "source": "data\\videos\\source.f136.mp4",
+  "video_width": 1270,
+  "video_height": 720,
+  "fps": 13.093,
+  "total_frames": 1452,
+  "processed_frames": 726,
+  "unique_people": 125,
+  "entries": 7,
+  "exits": 4,
+  "max_visible_density": 13,
+  "average_visible_density": 8.34,
+  "density_alert_threshold": 8,
+  "density_alert_frames": 477,
+  "zones": [
+    "Door Area",
+    "Front Traffic Lane",
+    "Central Browsing Zone",
+    "Left Product Zone",
+    "Queue / Service Zone"
+  ]
+}

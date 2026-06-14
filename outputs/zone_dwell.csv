@@ -1,0 +1,148 @@
+track_id,zone,dwell_seconds
+1,Central Browsing Zone,7.18
+1,Door Area,0.46
+1,Front Traffic Lane,11.76
+1,Queue / Service Zone,1.83
+2,Central Browsing Zone,0.46
+2,Front Traffic Lane,45.98
+2,Left Product Zone,67.06
+3,Front Traffic Lane,1.83
+4,Front Traffic Lane,2.9
+4,Queue / Service Zone,1.07
+5,Left Product Zone,3.82
+6,Left Product Zone,10.23
+7,Left Product Zone,3.67
+8,Left Product Zone,9.01
+9,Central Browsing Zone,22.3
+10,Central Browsing Zone,2.29
+10,Left Product Zone,1.22
+13,Left Product Zone,3.51
+19,Front Traffic Lane,0.15
+19,Left Product Zone,3.06
+20,Central Browsing Zone,9.01
+20,Door Area,0.15
+20,Front Traffic Lane,3.67
+40,Front Traffic Lane,1.37
+42,Door Area,3.51
+42,Queue / Service Zone,4.28
+45,Central Browsing Zone,2.75
+45,Left Product Zone,0.15
+52,Left Product Zone,17.87
+53,Door Area,0.92
+63,Central Browsing Zone,2.14
+63,Left Product Zone,0.61
+64,Front Traffic Lane,0.15
+64,Queue / Service Zone,0.46
+69,Left Product Zone,1.22
+74,Left Product Zone,0.92
+89,Central Browsing Zone,19.55
+89,Left Product Zone,0.15
+93,Left Product Zone,0.61
+110,Central Browsing Zone,0.61
+111,Left Product Zone,9.62
+112,Front Traffic Lane,0.15
+117,Left Product Zone,3.67
+128,Left Product Zone,1.99
+131,Left Product Zone,0.31
+149,Central Browsing Zone,3.21
+149,Front Traffic Lane,0.15
+149,Queue / Service Zone,0.15
+153,Left Product Zone,4.43
+160,Central Browsing Zone,3.67
+178,Front Traffic Lane,0.15
+188,Central Browsing Zone,3.97
+188,Front Traffic Lane,4.58
+188,Left Product Zone,0.15
+191,Central Browsing Zone,0.46
+194,Central Browsing Zone,0.46
+197,Left Product Zone,11.15
+201,Central Browsing Zone,0.92
+206,Front Traffic Lane,0.46
+208,Left Product Zone,2.9
+210,Left Product Zone,0.15
+226,Central Browsing Zone,2.9
+226,Left Product Zone,8.71
+235,Central Browsing Zone,0.76
+238,Central Browsing Zone,18.48
+239,Central Browsing Zone,28.56
+240,Front Traffic Lane,1.99
+240,Left Product Zone,6.72
+244,Left Product Zone,9.62
+248,Central Browsing Zone,0.61
+251,Left Product Zone,0.61
+257,Central Browsing Zone,0.15
+276,Left Product Zone,0.15
+280,Central Browsing Zone,0.15
+302,Left Product Zone,23.07
+308,Central Browsing Zone,21.39
+310,Left Product Zone,1.83
+317,Front Traffic Lane,0.76
+322,Left Product Zone,11.0
+338,Left Product Zone,4.43
+340,Central Browsing Zone,13.6
+340,Front Traffic Lane,15.43
+340,Left Product Zone,0.46
+352,Left Product Zone,0.61
+360,Left Product Zone,1.53
+366,Left Product Zone,0.31
+399,Central Browsing Zone,4.89
+399,Front Traffic Lane,2.44
+399,Queue / Service Zone,0.76
+411,Central Browsing Zone,3.82
+411,Front Traffic Lane,1.99
+411,Left Product Zone,6.42
+413,Front Traffic Lane,0.31
+413,Queue / Service Zone,0.31
+417,Left Product Zone,0.92
+423,Front Traffic Lane,1.53
+447,Left Product Zone,6.11
+454,Central Browsing Zone,4.58
+454,Front Traffic Lane,3.51
+454,Left Product Zone,1.83
+461,Left Product Zone,10.08
+462,Central Browsing Zone,2.9
+466,Left Product Zone,8.25
+469,Left Product Zone,10.54
+470,Central Browsing Zone,5.5
+489,Central Browsing Zone,1.83
+490,Front Traffic Lane,1.07
+494,Left Product Zone,16.65
+512,Central Browsing Zone,21.84
+517,Central Browsing Zone,8.55
+542,Left Product Zone,20.16
+544,Front Traffic Lane,0.46
+552,Central Browsing Zone,0.15
+552,Front Traffic Lane,8.25
+557,Left Product Zone,1.22
+559,Left Product Zone,0.76
+573,Left Product Zone,3.97
+577,Left Product Zone,12.07
+580,Central Browsing Zone,0.15
+590,Central Browsing Zone,0.46
+594,Central Browsing Zone,13.75
+594,Front Traffic Lane,3.97
+594,Queue / Service Zone,1.68
+603,Left Product Zone,1.53
+617,Front Traffic Lane,1.37
+623,Central Browsing Zone,0.31
+633,Central Browsing Zone,4.28
+633,Door Area,19.71
+633,Front Traffic Lane,0.31
+633,Queue / Service Zone,1.99
+638,Central Browsing Zone,0.61
+641,Front Traffic Lane,2.14
+644,Front Traffic Lane,0.31
+644,Left Product Zone,0.31
+651,Central Browsing Zone,4.43
+651,Left Product Zone,0.46
+652,Central Browsing Zone,0.15
+680,Left Product Zone,16.5
+683,Door Area,0.15
+686,Left Product Zone,1.53
+692,Central Browsing Zone,1.07
+693,Left Product Zone,16.04
+704,Central Browsing Zone,0.76
+704,Left Product Zone,0.46
+714,Left Product Zone,0.46
+725,Left Product Zone,13.14
+746,Left Product Zone,0.31
